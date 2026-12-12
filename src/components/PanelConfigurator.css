@@ -239,7 +239,7 @@
   margin-left: 0.5rem;
   padding: 0.25rem 0.5rem;
   background: var(--panel-border-selected);
-  color: white;
+  color: var(--configurator-on-primary);
   font-size: 0.75rem;
   border-radius: 12px;
   font-weight: normal;
@@ -297,7 +297,7 @@
   margin-top: 0.5rem;
   padding: 0.5rem 0.75rem;
   background: var(--panel-border-selected);
-  color: white;
+  color: var(--configurator-on-primary);
   border: none;
   border-radius: 4px;
   font-size: 0.75rem;
@@ -341,7 +341,7 @@
 .tab-mode-toggle.active {
   opacity: 1;
   background: var(--panel-border-selected);
-  color: white;
+  color: var(--configurator-on-primary);
   border-color: var(--panel-border-selected);
 }
 

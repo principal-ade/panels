@@ -17,8 +17,8 @@
 
 .tab-list {
   display: flex;
-  background: var(--tab-list-bg, #f5f5f5);
-  border-bottom: 1px solid var(--tab-border, #ddd);
+  background: var(--tab-list-bg);
+  border-bottom: 1px solid var(--tab-border);
   gap: 0;
   padding: 0;
   flex-shrink: 0;
@@ -73,15 +73,15 @@
 }
 
 .tab-button {
-  background: var(--tab-bg, #fff);
-  border: 1px solid var(--tab-border, #ddd);
+  background: var(--tab-bg);
+  border: 1px solid var(--tab-border);
   border-radius: 0;
   padding: 8px 16px;
   cursor: pointer;
   font-family: var(--tab-font-family, inherit);
   font-size: var(--tab-font-size, 14px);
   font-weight: var(--tab-font-weight, 500);
-  color: var(--tab-text, #333);
+  color: var(--tab-text);
   transition: all 0.2s ease;
   white-space: nowrap;
   display: flex;
@@ -122,7 +122,7 @@
 }
 
 .tab-position-left .tab-button:last-child {
-  border-bottom: 1px solid var(--tab-border, #ddd);
+  border-bottom: 1px solid var(--tab-border);
 }
 
 .tab-position-right .tab-button {
@@ -131,7 +131,7 @@
 }
 
 .tab-position-right .tab-button:last-child {
-  border-bottom: 1px solid var(--tab-border, #ddd);
+  border-bottom: 1px solid var(--tab-border);
 }
 
 .tab-icon {
@@ -156,24 +156,24 @@
 }
 
 .tab-button:hover {
-  background: var(--tab-bg-hover, #f9f9f9);
+  background: var(--tab-bg-hover);
 }
 
 .tab-button.active {
-  background: var(--tab-bg-active, #007bff);
-  color: var(--tab-text-active, #fff);
-  border-color: var(--tab-border-active, #007bff);
+  background: var(--tab-bg-active);
+  color: var(--tab-text-active);
+  border-color: var(--tab-border-active);
 }
 
 .tab-button:focus-visible {
-  outline: 2px solid var(--tab-focus, #007bff);
+  outline: 2px solid var(--tab-focus);
   outline-offset: 2px;
 }
 
 .tab-content {
   flex: 1;
   overflow: auto;
-  background: var(--tab-content-bg, #fff);
+  background: var(--tab-content-bg);
 }
 
 .tab-group-empty {
@@ -181,6 +181,6 @@
   align-items: center;
   justify-content: center;
   height: 100%;
-  color: var(--tab-empty-text, #999);
+  color: var(--tab-empty-text);
   font-style: italic;
 }

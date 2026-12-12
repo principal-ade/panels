@@ -13,6 +13,7 @@ import {
 } from '@dnd-kit/core';
 import { ConfigurablePanelLayout, ConfigurablePanelLayoutProps, ConfigurablePanelLayoutHandle } from './ConfigurablePanelLayout';
 import { PanelLayout, PanelDefinition } from './PanelConfigurator';
+import { mapThemeToPanelVars } from '../utils/themeMapping';
 import './EditablePanelLayout.css';
 
 // Re-export the handle type for convenience
@@ -210,7 +211,10 @@ export const EditableConfigurablePanelLayout: React.ForwardRefExoticComponent<
       onDragMove={handleDragMove}
       onDragEnd={handleDragEnd}
     >
-      <div className={`editable-panel-layout ${isEditMode ? 'edit-mode-active' : ''}`}>
+      <div
+        className={`editable-panel-layout ${isEditMode ? 'edit-mode-active' : ''}`}
+        style={mapThemeToPanelVars(layoutProps.theme) as React.CSSProperties}
+      >
         {/* Render layout with data attributes */}
         <ConfigurablePanelLayout
           ref={ref}

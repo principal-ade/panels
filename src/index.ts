@@ -8,7 +8,6 @@ import './components/PanelConfigurator.css';
 import './components/TabGroup.css';
 import './components/SnapCarousel.css';
 import './components/MobileTabNav.css';
-import './styles/globals.css';
 
 export { AnimatedResizableLayout, type AnimatedResizableLayoutProps } from './components/AnimatedResizableLayout';
 export { AnimatedVerticalLayout, type AnimatedVerticalLayoutProps } from './components/AnimatedVerticalLayout';

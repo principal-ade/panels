@@ -335,6 +335,7 @@ export const PanelConfigurator: React.FC<PanelConfiguratorProps> = ({
   const themeStyles = {
     '--configurator-bg': theme.colors.background,
     '--configurator-title': theme.colors.textSecondary,
+    '--configurator-on-primary': theme.colors.textOnPrimary,
 
     '--slot-bg': theme.colors.backgroundSecondary,
     '--slot-border': theme.colors.border,
@@ -358,7 +359,7 @@ export const PanelConfigurator: React.FC<PanelConfiguratorProps> = ({
     '--panel-preview-text': theme.colors.textMuted,
 
     '--clear-btn-bg': theme.colors.error,
-    '--clear-btn-text': theme.colors.background,
+    '--clear-btn-text': theme.colors.textOnError,
     '--clear-btn-hover': theme.colors.error,
 
     '--hint-bg': theme.colors.backgroundLight,

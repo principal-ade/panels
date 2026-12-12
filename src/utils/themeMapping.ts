@@ -14,7 +14,15 @@ export function mapThemeToPanelVars(theme: Theme): Record<string, string> {
     '--panel-button-hover': theme.colors.backgroundHover,
     '--panel-button-border': theme.colors.border,
     '--panel-button-icon': theme.colors.textSecondary,
-    '--panel-accent-bg': theme.colors.primary + '15', // primary color with 15% opacity
+    '--panel-accent-bg': theme.colors.backgroundSelected,
+    '--panel-text': theme.colors.text,
+    '--panel-text-secondary': theme.colors.textSecondary,
+    '--panel-focus-ring': theme.colors.focusRing,
+    '--panel-handle-bar': theme.colors.borderStrong,
+    '--panel-handle-bar-hover': theme.colors.textSecondary,
+    // Edit mode: the dimmed backdrop and the tint on a slot under the pointer
+    '--panel-edit-backdrop': theme.colors.backgroundActive,
+    '--panel-edit-slot-hover': theme.colors.backgroundSelected,
   };
 }
 
@@ -30,19 +38,19 @@ export function mapThemeToTabVars(theme: Theme): Record<string, string> {
     '--tab-bg-active': theme.colors.primary,
     '--tab-text': theme.colors.textSecondary,
     '--tab-text-hover': theme.colors.text,
-    '--tab-text-active': theme.colors.background,
+    '--tab-text-active': theme.colors.textOnPrimary,
     '--tab-icon-color': theme.colors.textTertiary,
-    '--tab-icon-active': theme.colors.background,
+    '--tab-icon-active': theme.colors.textOnPrimary,
     '--tab-border-hover': theme.colors.textSecondary,
     '--tab-border-active': theme.colors.primary,
-    '--tab-focus': theme.colors.primary,
+    '--tab-focus': theme.colors.focusRing,
     '--tab-content-bg': theme.colors.background,
     '--tab-empty-text': theme.colors.textMuted,
     '--tab-font-family': theme.fonts.body,
     '--tab-font-size': '11px',
     '--tab-font-weight': String(theme.fontWeights.medium),
     // Mobile-specific variables (transparent background, so text/icons are primary colored)
-    '--mobile-tab-text-active': theme.colors.primary,
-    '--mobile-tab-icon-active': theme.colors.primary,
+    '--mobile-tab-text-active': theme.colors.primaryText,
+    '--mobile-tab-icon-active': theme.colors.primaryText,
   };
 }
